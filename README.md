@@ -1,6 +1,6 @@
-<h1 align="center">Hi, I'm Noor Salah</h1>h1>
+<h1 align="center">Hi, I'm Noor Salah</h1>
 
-<p align="center"><strong>Full-Stack Developer · Web &amp; App Software · E-commerce, POS &amp; AI · Founder of MarktWelt (Dubai, UAE)</strong>strong></p>p>
+<p align="center"><strong>Full-Stack Developer · Web &amp; App Software · E-commerce, POS &amp; AI · Founder of MarktWelt (Dubai, UAE)</strong></p>
 
 ---
 
@@ -25,4 +25,3 @@
 - ✖️ X: [@Baryalay1983](https://x.com/Baryalay1983)
 - ▶️ YouTube: [@stoies-x4x](https://www.youtube.com/@stoies-x4x)
 - ✉️ Contact: [noormpk@gmail.com](mailto:noormpk@gmail.com)
-</strong>
