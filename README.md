@@ -1,16 +1,28 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Noor Salah</h1>h1>
 
-<!--
-**Noor1978/Noor1978** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center"><strong>Full-Stack Developer · Web &amp; App Software · E-commerce, POS &amp; AI · Founder of MarktWelt (Dubai, UAE)</strong>strong></p>p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I build
+
+- **Multi-vendor e-commerce marketplaces** — including [MarktWelt](https://marktwelt.com)
+- **Payment integrations** — Stripe, Apple Pay and PayPal
+- **Restaurant &amp; retail POS systems**
+- **Custom web and mobile apps**
+- **Clean, responsive HTML5 templates**
+
+## Tech stack
+
+**Python · Django · JavaScript · HTML5/CSS3 · PostgreSQL/MySQL · WordPress/WooCommerce · Stripe · Android/iOS workflows · AI integrations**
+
+## Links
+
+- 🌐 Portfolio: [marktwelt.com/portfolio](https://marktwelt.com/portfolio/)
+- 🛒 Marketplace: [marktwelt.com](https://marktwelt.com)
+- 🎨 HTML5 Templates: [noormpk.gumroad.com](https://noormpk.gumroad.com/)
+- 💼 LinkedIn: [linkedin.com/in/noor-muhammad](https://www.linkedin.com/in/noor-muhammad/)
+- ✖️ X: [@Baryalay1983](https://x.com/Baryalay1983)
+- ▶️ YouTube: [@stoies-x4x](https://www.youtube.com/@stoies-x4x)
+- ✉️ Contact: [noormpk@gmail.com](mailto:noormpk@gmail.com)
+</strong>
